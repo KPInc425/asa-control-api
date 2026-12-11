@@ -42,7 +42,7 @@
     "prom-client": "^15.0.0",
     "rcon": "^1.1.0",
     "socket.io": "^4.8.1",
-    "unzipper": "^0.12.3",
+    "unzipper": "^0.12.4",
     "winston": "^3.19.0",
     "winston-daily-rotate-file": "^4.7.1"
   },
